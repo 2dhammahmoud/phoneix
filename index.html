@@ -1500,6 +1500,18 @@
         }
     </script>
 
+    <script>
+function fitApp() {
+  var w = window.innerWidth, h = window.innerHeight;
+  var s = Math.min(w / 600, h / 1000);
+  var st = document.documentElement.style;
+  st.setProperty('--app-scale', s);
+  st.setProperty('--app-h', (h / s) + 'px');
+}
+window.addEventListener('resize', fitApp);
+fitApp();
+</script>
+
 </body>
 
 </html>
