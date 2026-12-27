@@ -3835,7 +3835,10 @@ img { -webkit-user-drag:none; }
 ::-webkit-scrollbar { display:none; }
 button:active, .nv:active, .chip:active { filter:brightness(1.3); scale:.93; }
 
-#epl-root {
-    transform-origin: center center;
-}
+.nv { font-size:16px; }
+.nv svg { width:28px; height:28px; }
+#topbar .brand { left:60px; }
+#topbar .brand-t { font-size:20px !important; }
+#topbar .brand-s { font-size:13px !important; }
+.htab { font-size:17px; }
 
