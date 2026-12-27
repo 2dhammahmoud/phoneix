@@ -3842,3 +3842,77 @@ button:active, .nv:active, .chip:active { filter:brightness(1.3); scale:.93; }
 #topbar .brand-s { font-size:13px !important; }
 .htab { font-size:17px; }
 
+
+/* ===== MOBILE SIZE UPDATE: paste at the END of your CSS ===== */
+#epl-root { transform-origin: top center !important; }
+
+/* top bar */
+#logo-wrap { width: 46px !important; height: 46px !important; }
+#topbar .brand { left: 72px; }
+#topbar .brand-t { font-size: 22px !important; }
+#topbar .brand-s { font-size: 14px !important; opacity: 1 !important; }
+#gw-slicer, #gw-slicer.points-mode { top: 56px; height: 40px; }
+#gw-slicer button { width: 32px; height: 32px; font-size: 20px; }
+#gw-slicer select { font-size: 17px; }
+.save { top: 56px; width: 134px; height: 40px; font-size: 14px; }
+#home-subnav { top: 106px; height: 54px; left: 12px; right: 12px; }
+.htab { font-size: 18px; }
+#chips-fab { left: 16px; right: auto; top: 56px; width: 46px; height: 40px; }
+
+/* pitch and players */
+.pw { top: calc(var(--app-h, 1000px) / 2 - 504px); height: 1000px; bottom: auto; transform: scale(1.1); transform-origin: 300px 531px; }
+.pl { transform: translateX(-50%) scale(1) !important; }
+.nm { font-size: 14px; }
+.bd { font-size: 12.5px; }
+.pos { font-size: 11px; }
+
+/* bottom bar */
+#nav { height: 84px; }
+.nv { font-size: 17px; gap: 5px; }
+.nv svg { width: 32px; height: 32px; }
+#info { bottom: 92px; }
+.pg-body, .lgx-body { bottom: 90px; }
+#hv-tickets { bottom: 90px; }
+#page-insights { padding-bottom: 104px; }
+
+/* text in other pages */
+.lgx-name, .lgx-subtab, .fx-tm-h, .fx-tm-a { font-size: 16px; }
+.epl-row { font-size: 13.5px; height: 37px; }
+.epl-set { height: 50px; font-size: 16px; }
+.in-tab, .in-bar-row, .tk-m-tm { font-size: 14px; }
+/* ===== FIRE THEME: load after your original CSS ===== */
+:root { --crimson: #E50914; --orange: #FF6A00; --amber: #FFC21A; --gold: #FFE58A; --sand: #FFE58A; }
+#epl-root { --g1: #3A0A00; --bg1: #0D0403; --bg2: #050101; --line: rgba(255, 170, 0, .45); }
+#epl-root.light { --g1: #FFFFFF; --bg1: #FFFFFF; --bg2: #FFF1D6; --line: rgba(230, 90, 0, .45); --gold: #9A3B00; }
+
+/* gold to fire buttons */
+.pill, .htab.on, .in-tab.on, .in-pill.on, .epl-tab.on, .epl-btn:not(.alt):not(.red), .lg-go, #chips-fab,
+#chips .cp:not(.used), #panel .btn:not(.alt), #info .btn, .row .btn, .fxm-close, .tk-open-btn:not(.picked), #gw-slicer button {
+    background: linear-gradient(135deg, #FFE566 0%, #FFC21A 40%, #FF6A00 100%);
+    color: #140400;
+}
+#chips-fab, .lg-go, .htab.on { box-shadow: 0 0 18px rgba(255, 106, 0, .75), 0 4px 10px rgba(229, 9, 20, .5); }
+
+/* red */
+.pl .tx { background: linear-gradient(135deg, #FF6A00, #E50914); border-color: #FFE58A; }
+.epl-btn.red { background: #E50914; color: #fff; }
+.lgx-mv.dn, .fxm-badge.neg { background: #FF1F2D; }
+.epl-row.z-r { background: linear-gradient(90deg, rgba(229, 9, 20, .5), var(--row1)); }
+#epl-root.light .epl-row.z-r { background: linear-gradient(90deg, rgba(229, 9, 20, .2), var(--row1)); }
+.epl-row.z-g { background: linear-gradient(90deg, rgba(255, 194, 26, .42), var(--row1)); }
+
+/* fire */
+#flames { opacity: .75; filter: saturate(2.2) contrast(1.2); }
+#epl-root.light #flames { opacity: .45; }
+.tk-fire { background: linear-gradient(135deg, #6A0006 0%, #E50914 45%, #FF5A00 78%, #FFB000 100%); text-shadow: 0 1px 3px rgba(0, 0, 0, .65); }
+.tk-counter, .tkm-ch.on, .tkm-ok { background: linear-gradient(135deg, #A80008, #E50914 55%, #FF5A00); color: #fff; }
+
+/* gold borders and glow */
+#nav { border-top-color: #FF6A00; box-shadow: 0 -6px 22px rgba(229, 9, 20, .4); }
+#panel, #sheet, #info, .mc, #chips-drawer, #gw-slicer, .fxm-sheet, .epl-box, .x, #chips-close { border-color: #FFC21A; }
+.nv.on, #chips .ci, .st b, .row .v, #chips-drawer .cd-head h3, .sw .ar { color: #FFC21A; }
+#epl-root.light .nv.on { color: #E55300; }
+#epl-root.light .brand-s { color: #C4000C; }
+.sel:before { border-color: #FFC21A; box-shadow: 0 0 18px #FF6A00; }
+.bd { background: linear-gradient(135deg, #FFE566, #FFB000); }
+.nm { color: #FFD84D; }
