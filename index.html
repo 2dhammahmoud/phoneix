@@ -1499,14 +1499,7 @@
             navigator.serviceWorker.register('./sw.js');
         }
     </script>
-    <script>
-function fitApp() {
-  var s = Math.min(window.innerWidth / 600, window.innerHeight / 1000);
-  document.documentElement.style.setProperty('--app-scale', s);
-}
-window.addEventListener('resize', fitApp);
-fitApp();
-</script>
+
 </body>
 
 </html>
