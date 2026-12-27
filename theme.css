@@ -3918,4 +3918,33 @@ button:active, .nv:active, .chip:active { filter:brightness(1.3); scale:.93; }
 .nm { color: #FFD84D; }
 
 
-#nav { background: red !important; }
+/* ===== الشريط اللي تحت ===== */
+#nav { height:104px; }
+.nv { font-size:19px; font-weight:800; gap:7px; }
+.nv svg { width:42px; height:42px; }
+#epl-root.light .nv { color:#3A2A1A; }
+#epl-root.light .nv.on { color:#E55300; }
+.pg-body { bottom:108px; }
+#info { bottom:112px; }
+
+/* ===== Leagues ===== */
+#page-leagues .lgx-top { top:96px; }
+.lgx-subtabs { top:152px; }
+.lgx-body { top:206px; bottom:108px; }
+.lgx-body > * { zoom:1.25; flex-shrink:0; }
+
+/* ===== Fixtures ===== */
+#page-season .fx-head { top:96px; }
+#page-season .fx-gwbar { top:150px; }
+#page-season .fx-scroll { top:214px; bottom:108px; overflow-y:auto; }
+#page-season .fx-scroll > * { zoom:1.22; }
+
+/* ===== Insights ===== */
+#page-insights { padding:100px 14px 112px; }
+.in-head { zoom:1.15; }
+.in-body { min-height:0; overflow-y:auto; }
+.in-body > * { zoom:1.25; flex-shrink:0; }
+
+/* ===== Tickets ===== */
+#hv-tickets { top:176px; bottom:108px; overflow-y:auto; }
+#hv-tickets > * { zoom:1.2; flex-shrink:0; }
