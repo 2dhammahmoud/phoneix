@@ -6,7 +6,7 @@
   "orientation": "portrait",
   "background_color": "#060607",
   "theme_color": "#0E0E10",
-  "Description":"Egyptian Fantasy Football League - Build your team, compete with friends, and track your points.",
+  "description": "Egyptian Fantasy Football League - Build your team, compete with friends, and track your points.",
   "icons": [
     {
       "src": "logo.webp",
